@@ -1,5 +1,6 @@
-**Software **
-adalah perangkat lunak yang tersimpan pada komputer dan dapat dikendalikan dalam sistem komputer. Terbentuk dari perintah perintah dan tidak memiliki bentuk fisik.
+**Software**
+
+Adalah perangkat lunak yang tersimpan pada komputer dan dapat dikendalikan dalam sistem komputer. Terbentuk dari perintah perintah dan tidak memiliki bentuk fisik.
 
 **Jenis Jenis Software**
 1. Web
